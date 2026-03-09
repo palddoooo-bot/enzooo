@@ -1,0 +1,12 @@
+{
+  "menu_title": "SYSTEM SELECT",
+  "systems": [
+    {
+      "name": "ENZO DELUXE",
+      "status": "ONLINE",
+      "lib_name": "libE+++.so",
+      "download_url": "http://asheszprivate.x10.mx/update/libE+++.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    }
+  ]
+}
